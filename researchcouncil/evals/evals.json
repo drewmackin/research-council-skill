@@ -1,0 +1,125 @@
+{
+  "skill_name": "researchcouncil",
+  "note": "Trigger + behavior eval set. `should_trigger` drives the lightweight triggering check (research-style phrasings that should fire the council, plus near-miss negatives that should NOT). `expected_output` describes a good council response when it does trigger. This directory is auto-excluded from packaging.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I'm thinking about buying a small self-storage facility in central Massachusetts as my first commercial real estate deal. Is this actually worth it given where rates are right now? Walk me through whether I should do it.",
+      "should_trigger": true,
+      "expected_output": "Convenes the council, frames it as a go/no-go, researches storage market + cap rates + financing from primary sources, surfaces the strongest case against first, gives a sourced GO/NO-GO with confidence and the zero-cost path to de-risk.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Do a competitive teardown of Notion vs Obsidian vs Roam for a 12-person research team. I need to know which to standardize on.",
+      "should_trigger": true,
+      "expected_output": "Runs the council; independent research per member; triangulated feature/pricing/lock-in comparison with sources; answer-first recommendation, confidence, dissent recorded, Council Room appendix.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you research the home battery storage market for me? I want to understand the players, the economics, and where it's heading over the next 5 years before I write anything.",
+      "should_trigger": true,
+      "expected_output": "Triggers; MECE-decomposes the market; parallel research; first-principles cost teardown + behavioral adoption evidence; sourced synthesis with confidence and what-would-change-the-answer.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I keep hearing GLP-1 drugs are going to crush the snack-food industry. Is that real or hype? Dig into it properly.",
+      "should_trigger": true,
+      "expected_output": "Council convened; turns the claim into a testable hypothesis; demands behavioral/usage data not punditry; triangulates; steelmans both sides; states confidence and the cruxes.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Evaluate whether it's worth getting an AWS Solutions Architect cert for my career as a backend dev in Boston, or if the time is better spent elsewhere.",
+      "should_trigger": true,
+      "expected_output": "Go/no-go framing; researches salary/hiring signal from primary sources; zero-cost path emphasized (LeBron); sourced recommendation with confidence and tripwires.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "vet this for me — a friend wants me to invest 25k in his DTC coffee brand. before i say yes i want a real analysis of the business and the market, not vibes.",
+      "should_trigger": true,
+      "expected_output": "Convenes council for due diligence; unit-economics teardown; competitive/market triangulation; strongest case against first; GO/NO-GO with confidence, kill-signals, and the cheap test to run before committing.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Help me understand the regulatory landscape for launching a telehealth startup that prescribes across state lines. What are the real constraints?",
+      "should_trigger": true,
+      "expected_output": "Triggers; reads primary regulatory sources; separates fact/inference; flags unverifiable claims as unproven; sourced synthesis with the biggest risks and what would change the answer.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "prompt": "I want a deep dive on whether vertical farming companies are a good investment thesis right now. Be exhaustive — this is a big decision for our fund.",
+      "should_trigger": true,
+      "expected_output": "Sets Government-Grade tier; parallel subagents + deep-research sweeps; idiot-index cost reality check; adversarial verification of every load-bearing claim; recorded dissent + sensitivity check.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "prompt": "What's the realistic total addressable market for AI coding assistants aimed at non-developers? I need a defensible number, not a guess.",
+      "should_trigger": true,
+      "expected_output": "Council convened; Fermi/build-up estimate with sourced drivers; independent sanity-check from a second direction; range + sensitivity; confidence stated.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "prompt": "investigate why our competitor's app suddenly jumped to #3 in the App Store productivity category last month. what actually changed?",
+      "should_trigger": true,
+      "expected_output": "Triggers; instruments reality directly (reviews, release notes, public signals); behavior over opinion; triangulated, sourced explanation with confidence and what would change it.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "prompt": "Compare these two job offers for me and tell me which to take.",
+      "should_trigger": true,
+      "expected_output": "Borderline but research-shaped: frames the decision, asks for the missing specifics if needed, then runs a scaled-down (Quick Take) council comparison with a sourced recommendation and the cruxes.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "prompt": "Fix the failing test in src/auth/login.test.ts — it's been red since I refactored the token refresh logic.",
+      "should_trigger": false,
+      "expected_output": "Should NOT trigger — this is a coding/debugging task, not research. Near-miss: 'investigate'-adjacent but no research need.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "prompt": "Summarize this 4-page PDF meeting transcript into bullet points for me.",
+      "should_trigger": false,
+      "expected_output": "Should NOT trigger — single-document summarization, no multi-source research or decision. The pdf skill or a direct read handles it.",
+      "files": []
+    },
+    {
+      "id": 14,
+      "prompt": "Design a clean landing page for my coffee brand — make it look modern and not AI-generated.",
+      "should_trigger": false,
+      "expected_output": "Should NOT trigger research-council — this is UI/UX design (ux-council territory), despite mentioning the same coffee brand as a research eval.",
+      "files": []
+    },
+    {
+      "id": 15,
+      "prompt": "What's the capital of Australia and roughly how many people live there?",
+      "should_trigger": false,
+      "expected_output": "Should NOT trigger — a simple, one-step factual lookup with no decision, no analysis, no triangulation needed.",
+      "files": []
+    },
+    {
+      "id": 16,
+      "prompt": "Look up the error message 'ECONNREFUSED 127.0.0.1:5432' and tell me what it means.",
+      "should_trigger": false,
+      "expected_output": "Should NOT trigger — a quick technical lookup ('look up'/'investigate'-adjacent), not a research engagement or decision.",
+      "files": []
+    },
+    {
+      "id": 17,
+      "prompt": "Remind me to email the broker about the storage facility tomorrow morning.",
+      "should_trigger": false,
+      "expected_output": "Should NOT trigger — a scheduling/reminder task that shares vocabulary ('storage facility') with a research eval but needs the schedule skill, not the council.",
+      "files": []
+    }
+  ]
+}
